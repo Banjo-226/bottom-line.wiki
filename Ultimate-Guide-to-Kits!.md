@@ -7,7 +7,7 @@ To have permission to the command overall, just have the permission bottomline.k
 ### Creating
 There is a whole section for kits in the configuration file, as of version 1.2.
 The default kits section in the configuration is this:
-In the kits area, there is also an option to change the permission message if the play has no permission to the kit. See [permissions](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!#Permissions)
+In the kits area, there is also an option to change the permission message if the play has no permission to the kit. See [permissions](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!#permissions)
 <pre><code># KITS #
 # The kits section can be set out exactly like /i
 # An example of spawning 10 cobblestone with the name of My favourite cobble! in red, and a lore of BottomLine with a 10 dollar fee would be like this:
