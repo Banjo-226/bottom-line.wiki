@@ -1,5 +1,5 @@
 # Welcome to the BottomLine wiki!
-Here you can find the main commands and permissions
+Here you can find the main commands with their respective permission
 
 ## Commands
 |Command    | Permission           |
