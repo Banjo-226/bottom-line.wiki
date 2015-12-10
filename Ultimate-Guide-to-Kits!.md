@@ -1,10 +1,10 @@
-## Ultimate guide to kits!
-### Permissions
+# Ultimate guide to kits!
+## Permissions
 All kits have their own permission. If the player has the permission `bottomline.kit.<name>` they can spawn the kit, but if they don't have that permission they will be denied to get the kit. If you want a player to have permission to all of the kits, give them `bottomline.kit.*`
 To override the costs of a kit, simply give the player `bottomline.kit.costoverride`
 To have permission to the command overall, just have the permission bottomline.kit
 
-### Creating
+## Creating
 There is a whole section for kits in the configuration file, as of version 1.2.
 The default kits section in the configuration is this:
 In the kits area, there is also an option to change the permission message if the play has no permission to the kit. See [permissions](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!#permissions)
@@ -53,3 +53,11 @@ Once you do that now we can start adding items. I will be adding 3 items. A 4 bi
     - 4 2 name:&4My_fave_cobble;lore:&cMined_from_the_ground...
     - 5:3 1 lore:&bFrom_the_jungle!</code></pre>
 Now you can save that, reload the config (/core rl) and do /kit github!
+
+### Outcome of github kit
+[![https://gyazo.com/b7bf9136498d06560a0160b888086a7e](https://i.gyazo.com/b7bf9136498d06560a0160b888086a7e.gif)](https://gyazo.com/b7bf9136498d06560a0160b888086a7e)
+
+## Show kits
+Simply, from console or in game, type /showkits [kit]
+This is an example of showing the kit we made above, github:
+[![https://gyazo.com/16a85eb082802238f1b2d665c3f2c93c](https://i.gyazo.com/16a85eb082802238f1b2d665c3f2c93c.png)](https://gyazo.com/16a85eb082802238f1b2d665c3f2c93c)
