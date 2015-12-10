@@ -1,7 +1,4 @@
-# Welcome to the BottomLine wiki!
-Here you can find the main commands and permissions
-
-## Commands
+## Commands Wiki
 |Command    | Permission           |
 |-----------|----------------------|
 |/rules     | bottomline.rules     |
