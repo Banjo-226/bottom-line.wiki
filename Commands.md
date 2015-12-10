@@ -1,4 +1,7 @@
-## Commands Wiki
+# Welcome to the BottomLine wiki!
+Here you can find the main commands and permissions
+
+## Commands
 |Command    | Permission           |
 |-----------|----------------------|
 |/rules     | bottomline.rules     |
@@ -48,3 +51,5 @@
 |/gamemode | bottomline.gamemode |
 |/home | bottomline.home |
 |/realname | bottomline.realname |
+|/kit | bottomline.kit |
+|/showkit | bottomline.kit.showkit |
