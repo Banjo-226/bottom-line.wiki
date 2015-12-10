@@ -7,7 +7,7 @@ To have permission to the command overall, just have the permission bottomline.k
 ### Creating
 There is a whole section for kits in the configuration file, as of version 1.2.
 The default kits section in the configuration is this:
-In the kits area, there is also an option to change the permission message if the play has no permission to the kit. See [permissions](http://https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!#Permissions)
+In the kits area, there is also an option to change the permission message if the play has no permission to the kit. See [permissions](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!#Permissions)
 <pre><code># KITS #
 # The kits section can be set out exactly like /i
 # An example of spawning 10 cobblestone with the name of My favourite cobble! in red, and a lore of BottomLine with a 10 dollar fee would be like this:
@@ -22,3 +22,34 @@ kits:
     cost: 0
     items:
     - 4 10 name:&4Introducing_kits;lore:&cTo_BottomLine!</code></pre>
+
+Now, to create a kit all that is required to make a kit is add an indent by two spaces below kits, or below another kit, then write the name of the kit followed by a column. We adding another kit to the default kits, to give us two kits over all.
+<pre><code>kits:
+  example:
+    cost: 0
+    items:
+    - 4 10 name:&4Introducing_kits;lore:&cTo_BottomLine!
+  github:</code></pre>
+
+After that, add a new line and then add another two spaces and write cost followed by a column and an amount, like so:
+<pre><code>kits:
+  example:
+    cost: 0
+    items:
+    - 4 10 name:&4Introducing_kits;lore:&cTo_BottomLine!
+  github:
+    cost: 100.00</code></pre>
+
+Once you do that now we can start adding items. I will be adding 3 items. A 4 birch logs, 2 cobblestone with the name of My fave cobble! and the lore of Mined from the ground..., and a single jungle wood plank with the lore of From the jungle!
+<pre><code>kits:
+  example:
+    cost: 0
+    items:
+    - 4 10 name:&4Introducing_kits;lore:&cTo_BottomLine!
+  github:
+    cost: 100.00
+    items:
+    - log 4
+    - 4 2 name:&4My_fave_cobble;lore:&cMined_from_the_ground...
+    - 5:3 1 lore:&bFrom_the_jungle!</code></pre>
+Now you can save that, reload the config (/core rl) and do /kit github!
