@@ -10,4 +10,6 @@ Here you can find the main commands and permissions
 |/amsg      | bottomline.adminchat |
 |/fly       | bottomline.fly       |
 |/tp        | bottomline.teleport  |
-|/tphere    | bottomline.teleport.here   | 
+|/tphere    | bottomline.teleport.here | 
+|/god | bottomline.god |
+|/tpa | bottomline.tpa |
