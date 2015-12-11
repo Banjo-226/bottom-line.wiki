@@ -8,7 +8,7 @@ Here you can find the main permissions with their respective command / event
 | bottomline.adminchat.* | op | /amsg, /amsg toggle |
 | bottomline.fly.* | op | /fly, /fly others |
 | bottomline.god.* | op | /god, /god others |
-| bottomline.teleport.* | op | /tp, /tphere, /tptoggle, /tpa, /tpahere |
+| bottomline.teleport.* | op | /tp, /tphere, /tptoggle, /tpa, /tpahere, /ftp |
 | bottomline.balance.* | op | /bal, /bal others, /eco, /eco others |
 | bottomline.message.* | op | /msg, /r, /msg & /r in colour |
 | bottomline.chat.* | op | no grammar, no spam check, chat in colour, no swear filter |
@@ -111,3 +111,5 @@ Here you can find the main permissions with their respective command / event
 | bottomline.kit.[name] | op | /kit [name] |
 | bottomline.teleport.force | op | /ftp |
 | bottomline.signs.colour | op | Colour signs |
+| bottomline.signs.format | op | Format signs |
+| bottomline.signs.magic | op | Magic signs |
