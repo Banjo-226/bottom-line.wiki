@@ -15,7 +15,7 @@ Here you can find the main permissions with their respective command / event
 | bottomline.ban.* | op | /ban, /unban, /tempban |
 | bottomline.inventory.* | op | /inv [open, open modify, hasitem, clear, clear others] |
 | bottomline.warp.* | op | /warp, /warp list, /warputil [set, remove, set override] |
-| bottomline.signs.* | op | Create heal, and feed sign |
+| bottomline.signs.* | op | Create heal, and feed sign, and all sign formatting |
 | bottomline.gamemode.* | op | /gmc, /gms, /gma |
 | bottomline.kit.* | op | /kit, all kits, /showkit |
 | bottomline.rules | true | /rules |
@@ -109,3 +109,5 @@ Here you can find the main permissions with their respective command / event
 | bottomline.kit.all | op | all kits |
 | bottomline.kit.showkit | true | /showkit |
 | bottomline.kit.[name] | op | /kit [name] |
+| bottomline.teleport.force | op | /ftp |
+| bottomline.signs.colour | op | Colour signs |
