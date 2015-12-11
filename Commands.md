@@ -53,3 +53,4 @@ Here you can find the main commands with their respective permission
 |/realname | bottomline.realname |
 |/kit | bottomline.kit |
 |/showkit | bottomline.kit.showkit |
+|/ftp | bottomline.teleport.force |
