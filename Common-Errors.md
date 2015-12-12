@@ -13,3 +13,7 @@ This is not my code's fault, it Bukkit not being able to find the updated method
 
 ### 'Could not pass event AsyncPlayerChatEvent to BottomLine: java.lang.NullPointerException'
 This is an error where something does not exist, so you most likely do not have a support permissions & chat plugin by Vault. I highly recommend [GroupManager by KHobbits](https://www.spigotmc.org/resources/groupmanager.23/) as it has Chat & Permissions support.
+
+## Metrics
+### Long enable time, also may crash your server
+Metrics has been going through lots of downtime lately which may cause delays in the enabling of this plugin and may even crash the servers. A fix to this while there is downtime is to change metrics to false in the config. Recently there has been a temporary fix for this checking if mcstats is available or not, although this still may slow down starting.
