@@ -54,3 +54,4 @@ Here you can find the main commands with their respective permission
 |/kit | bottomline.kit |
 |/showkit | bottomline.kit.showkit |
 |/ftp | bottomline.teleport.force |
+|/whois | bottomline.whois |
