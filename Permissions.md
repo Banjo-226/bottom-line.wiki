@@ -113,3 +113,5 @@ Here you can find the main permissions with their respective command / event
 | bottomline.signs.colour | op | Colour signs |
 | bottomline.signs.format | op | Format signs |
 | bottomline.signs.magic | op | Magic signs |
+| bottomline.whois | op | /whois |
+| bottomline.signs.modify.kit | op | Kit signs |
