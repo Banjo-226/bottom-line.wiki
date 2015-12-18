@@ -61,3 +61,9 @@ Now you can save that, reload the config (/core rl) and do /kit github!
 Simply, from console or in game, type /showkits [kit]
 This is an example of showing the kit we made above, github:
 [![https://gyazo.com/16a85eb082802238f1b2d665c3f2c93c](https://i.gyazo.com/16a85eb082802238f1b2d665c3f2c93c.png)](https://gyazo.com/16a85eb082802238f1b2d665c3f2c93c)
+
+## Kit signs
+As of update 1.2.1, you can now do a kit sign. The format can be done like so:
+<pre><code>[kits]
+your-kit-name-here</pre></code>
+This can give players a kit if they have the respective permission. This is just a small addition to the kit features.
