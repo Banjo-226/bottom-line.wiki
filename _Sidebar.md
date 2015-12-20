@@ -4,6 +4,8 @@
 
 ## Tutorials
 * [Kit guide](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!)
+* * [Creating](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!#creating)
+* * [Show kits](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!#show-kits)
 * API (coming soon!)
 
 ## Support
