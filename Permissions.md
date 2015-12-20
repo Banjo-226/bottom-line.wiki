@@ -1,5 +1,5 @@
-# Welcome to the BottomLine wiki!
-Here you can find the main permissions with their respective command / event
+### Welcome to the BottomLine Permissions Wiki!
+In the table below, you can find the permission with the default user (op, true [default player]) and its command or event. This is updated every time the plugin is updated.
 
 ## Permissions
 | Permission   | Default  | Command / Events |
