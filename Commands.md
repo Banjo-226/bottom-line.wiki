@@ -1,5 +1,5 @@
-# Welcome to the BottomLine wiki!
-Here you can find the main commands with their respective permission
+### Welcome to the BottomLine Commands Wiki!
+In the table below, you can find the command with its corresponding permission. This is updated every time the plugin is updated.
 
 ## Commands
 |Command    | Permission           |
