@@ -1,6 +1,6 @@
 # Ultimate guide to kits!
 ## Permissions
-All kits have their own permission. If the player has the permission `bottomline.kit.<name>` they can spawn the kit, but if they don't have that permission they will be denied to get the kit. If you want a player to have permission to all of the kits, give them `bottomline.kit.*`
+All kits have their own permission. If the player has the permission `bottomline.kit.<name>` they can spawn the kit, but if they don't have that permission they will be denied to get the kit. If you want a player to have permission to all of the kits, give them `bottomline.kit.all`
 To override the costs of a kit, simply give the player `bottomline.kit.costoverride`
 To have permission to the command overall, just have the permission bottomline.kit
 
