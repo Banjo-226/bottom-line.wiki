@@ -1,10 +1,9 @@
-# Welcome to the home of the BottomLine wiki
+## Welcome to the home of the BottomLine wiki
 
-## Commands
-[Click here for the commands, with their respective permissions](https://github.com/Banjo-226/bottom-line/wiki/Commands)
+Welcome to the wiki, the awesome place that contains all of the BottomLine goodness!
+Here you will be able to find some useful information on your way using bottomline.
 
-## Permissions
-[Click here for the permissions, with their respective command / event](https://github.com/Banjo-226/bottom-line/wiki/Permissions)
+### What is 'BottomLine'?
+BottomLine is a free Spigot plugin which contains a whole bunch of essential commands and features.
+The plugin is growing more and more at out weeks updates, on a Friday (AEST).
 
-## Kits Guide (for version 1.2 ->)
-[You can find all of the kit tutorials here](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!)
