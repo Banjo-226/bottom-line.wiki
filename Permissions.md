@@ -115,3 +115,7 @@ In the table below, you can find the permission with the default user (op, true 
 | bottomline.signs.magic | op | Magic signs |
 | bottomline.whois | op | /whois |
 | bottomline.signs.modify.kit | op | Kit signs |
+| bottomline.burn | op | /burn |
+| bottomline.extinguish | op | /extinguish |
+| bottomline.time | op | /time |
+| bottomline.hat | op | /hat |
