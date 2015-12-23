@@ -55,3 +55,7 @@ In the table below, you can find the command with its corresponding permission. 
 |/showkit | bottomline.kit.showkit |
 |/ftp | bottomline.teleport.force |
 |/whois | bottomline.whois |
+|/burn | bottomline.burn |
+|/extinguish | bottomline.extinguish |
+|/hat | bottomline.hat |
+|/time | bottomline.time |
