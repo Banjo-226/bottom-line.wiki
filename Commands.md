@@ -59,3 +59,4 @@ In the table below, you can find the command with its corresponding permission. 
 |/extinguish | bottomline.extinguish |
 |/hat | bottomline.hat |
 |/time | bottomline.time |
+|/weather | bottomline.weather |
