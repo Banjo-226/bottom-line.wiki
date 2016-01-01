@@ -118,4 +118,5 @@ In the table below, you can find the permission with the default user (op, true 
 | bottomline.burn | op | /burn |
 | bottomline.extinguish | op | /extinguish |
 | bottomline.time | op | /time |
-| bottomline.hat | op | /hat |
+| bottomline.hat | true | /hat |
+| bottomline.weather | op | /weather |
