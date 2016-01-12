@@ -120,3 +120,5 @@ In the table below, you can find the permission with the default user (op, true 
 | bottomline.time | op | /time |
 | bottomline.hat | true | /hat |
 | bottomline.weather | op | /weather |
+| bottomline.msgtoggle | op | /msgtoggle |
+| bottomline.back | true | /back |
