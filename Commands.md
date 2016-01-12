@@ -60,3 +60,5 @@ In the table below, you can find the command with its corresponding permission. 
 |/hat | bottomline.hat |
 |/time | bottomline.time |
 |/weather | bottomline.weather |
+|/msgtoggle | bottomline.msgtoggle |
+|/back | bottomline.back |
