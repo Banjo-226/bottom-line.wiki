@@ -6,7 +6,8 @@
 * [Kit guide](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!)
   * [Creating](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!#creating)
   * [Show kits](https://github.com/Banjo-226/bottom-line/wiki/Ultimate-Guide-to-Kits!#show-kits)
-* API (coming soon!)
+* [API](https://github.com/Banjo-226/bottom-line/wiki/API)
+  * [Custom chat tags](https://github.com/Banjo-226/bottom-line/wiki/API#)
 
 ## Support
 * [Common errors](https://github.com/Banjo-226/bottom-line/wiki/Common-Errors)
