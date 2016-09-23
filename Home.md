@@ -4,6 +4,4 @@ Welcome to the wiki, the awesome place that contains all of the BottomLine goodn
 Here you will be able to find some useful information on your way using bottomline.
 
 ### What is 'BottomLine'?
-BottomLine is a free Spigot plugin which contains a whole bunch of essential commands and features.
-The plugin is growing more and more at out weeks updates, on a Friday (AEST).
-
+BottomLine is a free Spigot plugin which contains a whole bunch of essential commands and features. BottomLine receives frequent updates ranging from a few days to around a month ensuring that you get the best experience
