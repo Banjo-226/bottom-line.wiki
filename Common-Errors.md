@@ -6,7 +6,8 @@ If you do not find your error listed here create a ticket [here](https://github.
 If the error is NoClassDefFoundError: net/milkbowl/vault/chat/Chat, you can follow these tips to fix your error
 
 Example stack trace / error:
-![](http://i.imgur.com/doXBNiT.jpg)
+![](http://i.imgur.com/pOjgcR1.png)
+![](http://i.imgur.com/dWitlji.png)
 This error can easily be fixed by updating Vault to the current version. If it is a few versions behind the current one, you will most likely get the error above.
 
 This is not my code's fault, it Bukkit not being able to find the updated methods which I use in Vault. As Vault gets updated more and more, this issue will not come up as much.
