@@ -17,6 +17,6 @@ This is an error where something does not exist, so you most likely do not have 
 
 ## Metrics
 ### Long enable time, also may crash your server
-{{strikethrough|Metrics has been going through lots of downtime lately which may cause delays in the enabling of this plugin and may even crash the servers. A fix to this while there is downtime is to change metrics to false in the config. Recently there has been a temporary fix for this checking if mcstats is available or not, although this still may slow down starting.}}
+~~Metrics has been going through lots of downtime lately which may cause delays in the enabling of this plugin and may even crash the servers. A fix to this while there is downtime is to change metrics to false in the config. Recently there has been a temporary fix for this checking if mcstats is available or not, although this still may slow down starting.~~
 bStats, is a new Metrics system which BottomLine will begin to use in the beginning of v1.2.9. It is in beta, but will be the new way for me to present Metrics as MCStats looks like it has been abandoned.
 ***
