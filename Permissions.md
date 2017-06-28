@@ -43,6 +43,7 @@ In the table below, you can find the permission with the default user (op, true 
 | bottomline.teleport.toggle | op | /tptoggle |
 | bottomline.teleport.toggle.others | op | /tptoggle others |
 | bottomline.break | op | /break |
+| bottomline.break.bypass | op | /break (allows to break blacklisted items) |
 | bottomline.afk | true | /afk |
 | bottomline.afk.others | op | /afk others |
 | bottomline.ping | true | /ping |
